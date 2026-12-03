@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28",
+  "lastUpdated": "2026-12-03",
   "source": {
     "name": "ESPNcricinfo RSS + ICC player news archive",
     "feedUrl": "https://www.espncricinfo.com/rss/content/story/feeds/0.xml",
@@ -55,6 +55,14 @@
       "summary": "Rohit Sharma, who turns 40 next April, last led Mumbai Indians in IPL 2023, when the team lost in Qualifier 2 to Gujarat Titans",
       "url": "https://www.cricinfo.com/ci/content/story/1563366.html?ex_cid=OTC-RSS",
       "category": "Latest article"
+    },
+    {
+      "title": "ICC Women’s Champions Trophy, 2027 Mandhana ready to lead India at Champions Trophy 2027 15h",
+      "publisher": "ICC",
+      "dateLabel": "ICC news archive",
+      "summary": "Article listed in the ICC Rohit Sharma news archive.",
+      "url": "https://www.icc-cricket.com/news/mandhana-composed-to-lead-india-at-champions-trophy-2027",
+      "category": "ICC player news"
     },
     {
       "title": "Rohit Sharma enters elite ODI run-club",
@@ -158,14 +166,6 @@
       "dateLabel": "7 May, 2025",
       "summary": "Article listed in the ICC Rohit Sharma news archive.",
       "url": "https://www.icc-cricket.com/news/revisiting-the-best-of-rohit-sharma-in-tests",
-      "category": "ICC player news"
-    },
-    {
-      "title": "India captain Rohit Sharma announces Test retirement",
-      "publisher": "ICC",
-      "dateLabel": "7 May, 2025",
-      "summary": "Article listed in the ICC Rohit Sharma news archive.",
-      "url": "https://www.icc-cricket.com/news/india-captain-rohit-sharma-announces-test-retirement",
       "category": "ICC player news"
     }
   ],
