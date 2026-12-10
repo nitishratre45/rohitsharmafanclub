@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09",
+  "lastUpdated": "2026-12-10",
   "source": {
     "name": "ESPNcricinfo RSS + ICC player news archive",
     "feedUrl": "https://www.espncricinfo.com/rss/content/story/feeds/0.xml",
@@ -41,9 +41,9 @@
   ],
   "articles": [
     {
-      "title": "ICC Women’s Champions Trophy, 2027 Mandhana ready to lead India at Champions Trophy 2027 7d",
+      "title": "ICC Women’s Champions Trophy, 2027 Mandhana ready to lead India at Champions Trophy 2027",
       "publisher": "ICC",
-      "dateLabel": "ICC news archive",
+      "dateLabel": "2 December, 2026",
       "summary": "Article listed in the ICC Rohit Sharma news archive.",
       "url": "https://www.icc-cricket.com/news/mandhana-composed-to-lead-india-at-champions-trophy-2027",
       "category": "ICC player news"
