@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10",
+  "lastUpdated": "2026-12-17",
   "source": {
     "name": "ESPNcricinfo RSS + ICC player news archive",
     "feedUrl": "https://www.espncricinfo.com/rss/content/story/feeds/0.xml",
@@ -40,6 +40,14 @@
     }
   ],
   "articles": [
+    {
+      "title": "Kishan on Siraj: 'We all feel for him and we all want him to get those wickets'",
+      "publisher": "ESPNcricinfo",
+      "dateLabel": "Thu, 17 Dec 2026 05:04:23 GMT",
+      "summary": "The India batter also spoke about his blinder at deep midwicket and his partnership with Rohit Sharma",
+      "url": "https://www.cricinfo.com/ci/content/story/1567408.html?ex_cid=OTC-RSS",
+      "category": "Latest article"
+    },
     {
       "title": "ICC Women’s Champions Trophy, 2027 Mandhana ready to lead India at Champions Trophy 2027",
       "publisher": "ICC",
