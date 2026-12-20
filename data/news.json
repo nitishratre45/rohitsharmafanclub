@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17",
+  "lastUpdated": "2026-12-20",
   "source": {
     "name": "ESPNcricinfo RSS + ICC player news archive",
     "feedUrl": "https://www.espncricinfo.com/rss/content/story/feeds/0.xml",
@@ -47,6 +47,14 @@
       "summary": "The India batter also spoke about his blinder at deep midwicket and his partnership with Rohit Sharma",
       "url": "https://www.cricinfo.com/ci/content/story/1567408.html?ex_cid=OTC-RSS",
       "category": "Latest article"
+    },
+    {
+      "title": "Gill hails Kohli's mature knock after series triumph 6h",
+      "publisher": "ICC",
+      "dateLabel": "ICC news archive",
+      "summary": "Article listed in the ICC Rohit Sharma news archive.",
+      "url": "https://www.icc-cricket.com/news/gill-hails-kohli-s-mature-knock-after-series-triumph",
+      "category": "ICC player news"
     },
     {
       "title": "ICC Women’s Champions Trophy, 2027 Mandhana ready to lead India at Champions Trophy 2027",
@@ -150,14 +158,6 @@
       "dateLabel": "8 May, 2025",
       "summary": "Article listed in the ICC Rohit Sharma news archive.",
       "url": "https://www.icc-cricket.com/news/five-candidates-to-replace-rohit-as-india-s-next-test-captain",
-      "category": "ICC player news"
-    },
-    {
-      "title": "Revisiting the best of Rohit Sharma in Tests",
-      "publisher": "ICC",
-      "dateLabel": "7 May, 2025",
-      "summary": "Article listed in the ICC Rohit Sharma news archive.",
-      "url": "https://www.icc-cricket.com/news/revisiting-the-best-of-rohit-sharma-in-tests",
       "category": "ICC player news"
     }
   ],
