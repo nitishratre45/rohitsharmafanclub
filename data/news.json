@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24",
+  "lastUpdated": "2026-12-25",
   "source": {
     "name": "ESPNcricinfo RSS + ICC player news archive",
     "feedUrl": "https://www.espncricinfo.com/rss/content/story/feeds/0.xml",
@@ -49,7 +49,7 @@
       "category": "Latest article"
     },
     {
-      "title": "Gill hails Kohli's mature knock after series triumph 5d",
+      "title": "Gill hails Kohli's mature knock after series triumph 6d",
       "publisher": "ICC",
       "dateLabel": "ICC news archive",
       "summary": "Article listed in the ICC Rohit Sharma news archive.",
